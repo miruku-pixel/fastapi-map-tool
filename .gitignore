@@ -1,0 +1,12 @@
+# .gitignore
+
+# Virtual environment files
+venv/
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
